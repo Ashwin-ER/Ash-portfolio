@@ -2,7 +2,7 @@
 
 Personal portfolio of Ashwin ER, AI/ML Engineer.
 
-Live site: https://ashwin-er-portfolio-five.vercel.app
+Live site: https://ash-portfolio-henna.vercel.app
 
 ## About
 
