@@ -335,6 +335,13 @@ body:not([data-view="home"]) .social-rail{display:none}
 .proj-tags{margin-top:auto;padding-top:1.3rem}
 .proj-tags::before{content:"";display:block;height:1px;background:var(--line-light);margin-bottom:1rem}
 .proj-tags span{display:inline-block;font-size:.84rem;margin:0 .7rem .35rem 0;color:var(--accent);font-weight:500}
+.proj-link{
+  margin-top:1.05rem;display:inline-flex;align-items:center;gap:.45rem;align-self:flex-start;
+  font-family:var(--sans);font-weight:700;font-size:.95rem;color:var(--ink);text-decoration:none;
+  border-bottom:2px solid var(--accent);padding-bottom:.15rem;
+}
+.proj-link .arr{color:var(--accent);transition:transform .3s var(--ease)}
+.proj-link:hover .arr{transform:translate(3px,-3px)}
 
 /* feats */
 .view.feats-view{
@@ -652,7 +659,7 @@ body:not([data-view="home"]) .social-rail{display:none}
     <div class="view-inner">
       <p class="view-kicker">04 — Projects</p>
       <h2 class="view-title">Things I&rsquo;ve made.</h2>
-      <p class="view-lede">Low-light imaging, a private local LLM, hands-free control, and medical detection — four builds, four different problems.</p>
+      <p class="view-lede">Eight builds, eight different problems — mortgage and security agents, RAG, voice commerce, low-light imaging, a private local LLM, hands-free control, and medical detection.</p>
 
       <div class="proj-tools">
         <button class="proj-arrow" id="proj-prev" type="button" aria-label="Previous project">
@@ -665,6 +672,95 @@ body:not([data-view="home"]) .social-rail{display:none}
       </div>
 
       <div class="proj-track" id="proj-track">
+        <article class="proj-card">
+          <div class="proj-art" aria-hidden="true">
+            <svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice">
+              <rect width="400" height="200" fill="#121016"/>
+              <path d="M96 148 V92 L164 40 L232 92 V148" fill="none" stroke="#f1ebdd" stroke-width="6" stroke-linejoin="round"/>
+              <path d="M136 148 V112 a28 28 0 0 1 56 0 V148" fill="none" stroke="#9a7bff" stroke-width="5"/>
+              <circle cx="286" cy="86" r="46" fill="#6337e8" stroke="#f1ebdd" stroke-width="4"/>
+              <circle cx="286" cy="86" r="32" fill="none" stroke="#f1ebdd" stroke-width="3" stroke-dasharray="4 7"/>
+              <path d="M286 64 v44 M300 74 q-14 -10 -26 -2 q-11 8 2 14 q16 7 24 13 q8 10 -4 16 q-13 6 -26 -3" fill="none" stroke="#f1ebdd" stroke-width="5" stroke-linecap="round"/>
+              <path d="M70 168 h260" stroke="#6337e8" stroke-width="5" stroke-linecap="round"/>
+              <path d="M92 182 h44 M156 182 h44 M220 182 h44" stroke="#f1ebdd" stroke-width="4" stroke-linecap="round" opacity=".65"/>
+            </svg>
+          </div>
+          <div class="proj-body">
+            <p class="proj-when">GitHub · LLM Agent</p>
+            <h3>COINED ONE — UAE Mortgage AI Assistant</h3>
+            <p>Guides Buy-vs-Rent decisions under hard constraints — 80% LTV, 7% fees. The LLM never calculates EMI itself; it delegates the maths to a deterministic TypeScript tool via function calling, so there&rsquo;s no mathematical hallucination.</p>
+            <p class="proj-tags"><span>#react</span><span>#vite</span><span>#gemini-2.5-flash</span><span>#typescript</span><span>#function-calling</span></p>
+            <a class="proj-link" href="https://github.com/Ashwin-ER/COINED-ONE" target="_blank" rel="noopener">View on GitHub <span class="arr" aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="proj-card">
+          <div class="proj-art" aria-hidden="true">
+            <svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice">
+              <rect width="400" height="200" fill="#6337e8"/>
+              <rect x="70" y="34" width="118" height="142" rx="8" fill="#f1ebdd" transform="rotate(-6 129 105)"/>
+              <rect x="96" y="30" width="118" height="142" rx="8" fill="#121016" transform="rotate(4 155 101)"/>
+              <path d="M122 66 h66 M120 88 h70 M118 110 h48" stroke="#9a7bff" stroke-width="7" stroke-linecap="round"/>
+              <circle cx="268" cy="92" r="52" fill="none" stroke="#f1ebdd" stroke-width="7"/>
+              <path d="M306 130 L344 168" stroke="#f1ebdd" stroke-width="12" stroke-linecap="round"/>
+              <circle cx="268" cy="92" r="12" fill="#f1ebdd"/>
+              <path d="M268 52 V72 M268 112 V132 M228 92 H248 M288 92 H308" stroke="#f1ebdd" stroke-width="5" stroke-linecap="round"/>
+              <circle cx="268" cy="46" r="6" fill="#121016"/><circle cx="222" cy="92" r="6" fill="#121016"/><circle cx="314" cy="92" r="6" fill="#121016"/>
+            </svg>
+          </div>
+          <div class="proj-body">
+            <p class="proj-when">GitHub · RAG Agent</p>
+            <h3>RAGent — AI Agent with RAG</h3>
+            <p>An agent that decides whether to answer directly or retrieve document chunks via RAG, returning structured answers with sources. Tool calling and session memory, Dockerised for Azure App Service.</p>
+            <p class="proj-tags"><span>#fastapi</span><span>#azure-openai</span><span>#azure-ai-search</span><span>#docker</span><span>#rag</span></p>
+            <a class="proj-link" href="https://github.com/Ashwin-ER/RAGent" target="_blank" rel="noopener">View on GitHub <span class="arr" aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="proj-card">
+          <div class="proj-art" aria-hidden="true">
+            <svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice">
+              <rect width="400" height="200" fill="#f1ebdd"/>
+              <path d="M52 100 v0 M82 78 v44 M112 56 v88 M142 72 v56 M172 42 v116 M202 66 v68 M232 84 v32" stroke="#6337e8" stroke-width="11" stroke-linecap="round"/>
+              <path d="M272 66 h78 l-8 104 a10 10 0 0 1 -10 9 h-42 a10 10 0 0 1 -10 -9 Z" fill="#121016"/>
+              <path d="M292 66 a19 19 0 0 1 38 0" fill="none" stroke="#121016" stroke-width="7"/>
+              <circle cx="311" cy="118" r="17" fill="none" stroke="#9a7bff" stroke-width="5"/>
+              <path d="M311 108 v10 l7 6" stroke="#f1ebdd" stroke-width="4" fill="none" stroke-linecap="round"/>
+              <circle cx="52" cy="100" r="6" fill="#121016"/>
+            </svg>
+          </div>
+          <div class="proj-body">
+            <p class="proj-when">GitHub · Voice AI</p>
+            <h3>Voice-Powered E-commerce Agent</h3>
+            <p>Real-time voice shopping: browser speech recognition streams transcription to a FastAPI backend, where OpenAI function calling turns &ldquo;red shoes under 50 dollars&rdquo; into structured product filters.</p>
+            <p class="proj-tags"><span>#web-speech-api</span><span>#fastapi</span><span>#openai</span><span>#function-calling</span></p>
+            <a class="proj-link" href="https://github.com/Ashwin-ER/Voice-E-commerce-Agent" target="_blank" rel="noopener">View on GitHub <span class="arr" aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="proj-card">
+          <div class="proj-art" aria-hidden="true">
+            <svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice">
+              <rect width="400" height="200" fill="#17132b"/>
+              <path d="M200 24 L276 52 V104 Q276 154 200 180 Q124 154 124 104 V52 Z" fill="#6337e8" stroke="#f1ebdd" stroke-width="4" stroke-linejoin="round"/>
+              <path d="M200 44 L256 64 V104 Q256 140 200 160 Q144 140 144 104 V64 Z" fill="none" stroke="#f1ebdd" stroke-width="3" opacity=".7"/>
+              <rect x="172" y="96" width="56" height="44" rx="8" fill="#f1ebdd"/>
+              <path d="M182 96 V82 a18 18 0 0 1 36 0 V96" fill="none" stroke="#f1ebdd" stroke-width="7"/>
+              <circle cx="200" cy="114" r="7" fill="#121016"/>
+              <path d="M200 118 v10" stroke="#121016" stroke-width="6" stroke-linecap="round"/>
+              <path d="M62 58 h44 M62 78 h30 M294 122 h44 M308 142 h30" stroke="#9a7bff" stroke-width="6" stroke-linecap="round"/>
+              <circle cx="84" cy="140" r="7" fill="#f1ebdd"/><circle cx="316" cy="58" r="7" fill="#f1ebdd"/>
+            </svg>
+          </div>
+          <div class="proj-body">
+            <p class="proj-when">GitHub · Self-Hosted LLM</p>
+            <h3>Security Intelligence Chatbot</h3>
+            <p>Fully self-hosted on Hugging Face Spaces with no external API costs. LangChain RAG over ChromaDB streams grounded answers about threat data, risk scores and FAQs.</p>
+            <p class="proj-tags"><span>#fastapi</span><span>#ollama</span><span>#langchain</span><span>#chromadb</span><span>#docker</span></p>
+            <a class="proj-link" href="https://github.com/Ashwin-ER/security-chatbot" target="_blank" rel="noopener">View on GitHub <span class="arr" aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
         <article class="proj-card">
           <div class="proj-art" aria-hidden="true">
             <svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice">
@@ -1003,6 +1099,9 @@ body:not([data-view="home"]) .social-rail{display:none}
       dragging = false; track.classList.remove("dragging");
     });
   });
+  track.addEventListener("click", function(e){
+    if (dragMoved) { e.preventDefault(); e.stopPropagation(); dragMoved = false; }
+  }, true);
 
   /* ---- skills particle network ---- */
   var canvas = document.getElementById("skills-canvas");
