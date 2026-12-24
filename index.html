@@ -416,23 +416,11 @@ body:not([data-view="home"]) .social-rail{display:none}
 .bring h3{font-family:var(--sans);font-weight:800;font-size:1.12rem;margin:.3rem 0 .45rem;color:var(--cream)}
 .bring p{font-size:.9rem;line-height:1.7;opacity:.85}
 
-/* ---------- projects: case-study rows + more builds ---------- */
+/* ---------- projects: case-study rows ---------- */
 .case{margin-top:.4rem}
 .case p{padding:.7rem 0;border-top:1px dashed var(--line-light);font-size:.93rem}
 .case p:first-child{border-top:0}
 .case .case-label{display:block;font-size:.68rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);margin-bottom:.3rem}
-.more-builds{margin-top:3.2rem}
-.more-builds h3{font-family:var(--sans);font-weight:800;font-size:1.6rem;margin-bottom:.5rem}
-.more-builds>p{font-size:.95rem;line-height:1.7;opacity:.85;max-width:36rem}
-.mini-grid{display:grid;grid-template-columns:1fr;gap:1.2rem;margin-top:1.6rem}
-@media(min-width:860px){.mini-grid{grid-template-columns:repeat(3,1fr)}}
-.mini-card{border:1px solid var(--line-dark);background:rgba(241,235,221,.04);padding:1.5rem 1.5rem 1.35rem;display:flex;flex-direction:column}
-.mini-card .proj-when{color:var(--accent-soft)}
-.mini-card h4{font-family:var(--sans);font-weight:800;font-size:1.18rem;line-height:1.25;margin:.5rem 0 .6rem}
-.mini-card p{font-size:.92rem;line-height:1.72;opacity:.88}
-.mini-card .proj-tags{margin-top:auto}
-.mini-card .proj-tags::before{background:var(--line-dark)}
-.mini-card .proj-tags span{color:var(--accent-soft)}
 
 /* ---------- feats: secondary list ---------- */
 .feat-secondary{margin-top:3rem;max-width:40rem}
@@ -801,7 +789,7 @@ body:not([data-view="home"]) .social-rail{display:none}
     <div class="view-inner">
       <p class="view-kicker">04 — Projects</p>
       <h2 class="view-title">Things I&rsquo;ve made.</h2>
-      <p class="view-lede">Five featured builds, each with the problem, the architecture and the engineering call that mattered — mortgage and security agents, RAG, voice commerce, and published low-light imaging research.</p>
+      <p class="view-lede">Eight builds, each with the problem, the architecture and the engineering call that mattered — mortgage and security agents, RAG, voice commerce, published low-light imaging research, local inference, accessibility control and medical detection.</p>
 
       <div class="proj-tools">
         <button class="proj-arrow" id="proj-prev" type="button" aria-label="Previous project">
@@ -929,31 +917,70 @@ body:not([data-view="home"]) .social-rail{display:none}
 
 
 
-      </div>
-
-      <div class="more-builds">
-        <h3>More builds</h3>
-        <p>Earlier work that still holds up — privacy-first local inference, hands-free accessibility control, and medical detection.</p>
-        <div class="mini-grid">
-          <article class="mini-card">
+        <article class="proj-card">
+          <div class="proj-art" aria-hidden="true">
+            <svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice">
+              <rect width="400" height="200" fill="#121016"/>
+              <rect x="104" y="34" width="192" height="118" rx="10" fill="#f1ebdd"/>
+              <rect x="122" y="52" width="156" height="82" rx="6" fill="#17132b"/>
+              <path d="M140 78 h74 M140 98 h48" stroke="#9a7bff" stroke-width="7" stroke-linecap="round"/>
+              <circle cx="244" cy="106" r="17" fill="#6337e8" stroke="#f1ebdd" stroke-width="3.5"/>
+              <rect x="236" y="104" width="16" height="13" rx="3" fill="#f1ebdd"/>
+              <path d="M239 104 v-4 a5 5 0 0 1 10 0 v4" fill="none" stroke="#f1ebdd" stroke-width="3.5"/>
+              <path d="M84 168 h232 l-14 14 H98 Z" fill="#6337e8"/>
+              <circle cx="66" cy="62" r="7" fill="#9a7bff"/><circle cx="334" cy="62" r="7" fill="#f1ebdd"/>
+              <path d="M66 62 h28 M306 62 h28" stroke="#6337e8" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 8"/>
+            </svg>
+          </div>
+          <div class="proj-body">
             <p class="proj-when">Sep 2024</p>
-            <h4>Local LLM Chatbot with Ollama</h4>
-            <p>A privacy-focused chatbot that runs entirely on your own machine — no data leaves the device. Streamlit frontend, REST API backend.</p>
+            <h3>Local LLM Chatbot with Ollama</h3>
+            <div class="case"><p><span class="case-label">Problem</span>Cloud chatbots mean your conversations leave your machine — a non-starter when privacy is the point.</p><p><span class="case-label">What I built</span>A privacy-focused chatbot that runs entirely on your own machine, with a Streamlit frontend and a REST API backend.</p><p><span class="case-label">Key decision</span>Inference stays local with Ollama, so no data leaves the device — privacy by where the model runs, not by a settings toggle.</p></div>
             <p class="proj-tags"><span>#python</span><span>#ollama</span><span>#streamlit</span><span>#rest-api</span></p>
-          </article>
-          <article class="mini-card">
+          </div>
+        </article>
+
+        <article class="proj-card">
+          <div class="proj-art" aria-hidden="true">
+            <svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice">
+              <rect width="400" height="200" fill="#6337e8"/>
+              <path d="M62 100 Q132 34 202 100 Q132 166 62 100 Z" fill="#f1ebdd"/>
+              <circle cx="132" cy="100" r="30" fill="#121016"/>
+              <circle cx="132" cy="100" r="13" fill="#9a7bff"/>
+              <circle cx="140" cy="92" r="4" fill="#f1ebdd"/>
+              <path d="M258 150 V78 a11 11 0 0 1 22 0 V62 a11 11 0 0 1 22 0 v16 a11 11 0 0 1 22 0 v34 q0 52 -42 52 q-24 0 -24 -14 Z" fill="#f1ebdd" stroke="#121016" stroke-width="5" stroke-linejoin="round"/>
+              <path d="M202 100 H238" stroke="#f1ebdd" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 9"/>
+              <path d="M318 44 l10 24 6 -10 10 4 Z" fill="#121016" stroke="#f1ebdd" stroke-width="3" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="proj-body">
             <p class="proj-when">Jan 2024 · HCI</p>
-            <h4>Gesture &amp; Eye-Tracking Systems</h4>
-            <p>Hands-free computer control for accessibility: 90% hand-gesture recognition accuracy and real-time eye-tracking cursor movement.</p>
+            <h3>Gesture &amp; Eye-Tracking Systems</h3>
+            <div class="case"><p><span class="case-label">Problem</span>A mouse and keyboard lock people out of their own computer when hands-free control is what they need.</p><p><span class="case-label">What I built</span>Hands-free computer control for accessibility — hand gestures recognised in real time, with eye tracking moving the cursor.</p><p><span class="case-label">Proof</span>90% hand-gesture recognition accuracy, with real-time eye-tracking cursor movement.</p></div>
             <p class="proj-tags"><span>#python</span><span>#opencv</span><span>#mediapipe</span><span>#pyautogui</span></p>
-          </article>
-          <article class="mini-card">
+          </div>
+        </article>
+
+        <article class="proj-card">
+          <div class="proj-art" aria-hidden="true">
+            <svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice">
+              <rect width="400" height="200" fill="#f1ebdd"/>
+              <path d="M200 34 v132" stroke="#121016" stroke-width="5" stroke-linecap="round"/>
+              <path d="M200 48 q-52 -26 -78 12 q-34 8 -26 44 q-16 34 20 48 q6 30 44 22 q22 10 40 -8" fill="none" stroke="#121016" stroke-width="6" stroke-linecap="round"/>
+              <path d="M200 48 q52 -26 78 12 q34 8 26 44 q16 34 -20 48 q-6 30 -44 22 q-22 10 -40 -8" fill="none" stroke="#121016" stroke-width="6" stroke-linecap="round"/>
+              <path d="M146 78 q18 10 8 28 M254 78 q-18 10 -8 28 M150 132 q20 -6 30 10 M250 132 q-20 -6 -30 10" fill="none" stroke="#9a7bff" stroke-width="5" stroke-linecap="round"/>
+              <rect x="228" y="66" width="58" height="58" fill="none" stroke="#6337e8" stroke-width="5"/>
+              <path d="M228 84 v-18 h18 M268 66 h18 v18 M286 106 v18 h-18 M246 124 h-18 v-18" fill="none" stroke="#6337e8" stroke-width="7" stroke-linecap="round"/>
+              <circle cx="257" cy="95" r="9" fill="#6337e8"/>
+            </svg>
+          </div>
+          <div class="proj-body">
             <p class="proj-when">Nov 2023</p>
-            <h4>Brain Tumor Identification</h4>
-            <p>Built with a 6-member team: 98% detection accuracy and 20% faster diagnosis, validated in real-time clinical settings.</p>
+            <h3>Brain Tumor Identification</h3>
+            <div class="case"><p><span class="case-label">Problem</span>Spotting a brain tumor in a scan takes specialist time — and every delay in diagnosis matters.</p><p><span class="case-label">What I built</span>A detection system built with a 6-member team, validated in real-time clinical settings.</p><p><span class="case-label">Proof</span>98% detection accuracy and 20% faster diagnosis.</p></div>
             <p class="proj-tags"><span>#python</span><span>#tensorflow</span><span>#yolov8</span><span>#opencv</span></p>
-          </article>
-        </div>
+          </div>
+        </article>
       </div>
 
       <p class="view-foot">Want the deep dive on any of these — architecture, trade-offs, what broke first? <button class="linklike" type="button" data-goto="contact">Say hello</button>.</p>
