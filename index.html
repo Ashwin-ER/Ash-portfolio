@@ -355,6 +355,8 @@ body:not([data-view="home"]) .social-rail{display:none}
 }
 .proj-link .arr{color:var(--accent);transition:transform .3s var(--ease)}
 .proj-link:hover .arr{transform:translate(3px,-3px)}
+.proj-links{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;margin-top:1.05rem}
+.proj-links .proj-link{margin-top:0}
 
 /* feats */
 .view.feats-view{
@@ -918,6 +920,10 @@ body:not([data-view="home"]) .social-rail{display:none}
             <h3>Image Enhancement with Zero-DCE &amp; GAN</h3>
             <div class="case"><p><span class="case-label">Problem</span>Low-light photos lose the detail that both people and downstream vision systems need.</p><p><span class="case-label">What I built</span>Zero-DCE pixel-level curve optimisation combined with a GAN, noise reduction built into the pipeline, served as a real-time web application.</p><p><span class="case-label">Proof</span>Published at ISACC 2025 and indexed on IEEE Xplore — peer-reviewed, not just a repo.</p></div>
             <p class="proj-tags"><span>#python</span><span>#tensorflow</span><span>#pytorch</span><span>#opencv</span><span>#numpy</span></p>
+            <div class="proj-links">
+              <a class="proj-link" href="https://image-enhancer-plum.vercel.app/" target="_blank" rel="noopener">Live demo <span class="arr" aria-hidden="true">↗</span></a>
+              <a class="proj-link" href="https://github.com/Ashwin-ER/image-enhancer" target="_blank" rel="noopener">GitHub <span class="arr" aria-hidden="true">↗</span></a>
+            </div>
           </div>
         </article>
 
